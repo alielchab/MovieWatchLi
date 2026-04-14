@@ -16,3 +16,12 @@
         {/if}
     </div>
 </a>
+
+
+        <!-- {#if movie.watchlist === false}
+            <button class="btn btn-primary">Add to Watchlist</button>
+        {:else}
+            <button class="btn btn-danger">Remove from Watchlist</button>
+        {/if}
+    </div>
+</a> -->
