@@ -1,0 +1,22 @@
+.movie {
+    background-color: #444444;
+    width: 250px;
+}
+
+.margin {
+    margin-top: 10px;
+}
+
+.moviePara {
+    padding-left: 10px;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.link {
+    color: #FFFF;
+    text-decoration: none;
+}
